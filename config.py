@@ -1,0 +1,11 @@
+EPOCHS = 10000
+LR = 1e-3
+
+N_F = 10000
+N_IC = 100
+N_BC = 100
+
+HIDDEN_DIM = 50
+HIDDEN_LAYERS = 4
+
+DEVICE = "cuda"
